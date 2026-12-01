@@ -1,0 +1,89 @@
+{
+ "schema": "hl-morning/v1",
+ "date": "2026-09-26",
+ "updated_at": null,
+ "updated_at_raw": null,
+ "window": {
+  "start": "2026-09-25T08:10:00+08:00",
+  "end": "2026-09-26T08:10:00+08:00"
+ },
+ "tracking": [
+  "币安提现"
+ ],
+ "items": [
+  {
+   "title": "Gemini 质押的 HYPE 将委托给 Kinetiq",
+   "summary": "Kinetiq 原帖宣布 Gemini 上质押的 HYPE 会委托给 Kinetiq 验证者，实际迁移规模还要看数据。",
+   "sources": [
+    {
+     "name": "Kinetiq",
+     "url": "https://x.com/Kinetiq_xyz/status/2103601890361843911"
+    }
+   ],
+   "flags": [
+    "项目自述"
+   ],
+   "title_width": 18,
+   "file_order": 1
+  },
+  {
+   "title": "Bounce 上线 ENA 杠杆代币",
+   "summary": "Outcome 上线 HYPE 15 分钟盘，Nest 预告下周再发 500 HYPE；都是项目方自述。",
+   "sources": [
+    {
+     "name": "Bounce",
+     "url": "https://x.com/BounceTech/status/2103480299891876249"
+    },
+    {
+     "name": "Outcome",
+     "url": "https://x.com/Outcomexyz/status/2103467501183201515"
+    },
+    {
+     "name": "Nest",
+     "url": "https://x.com/NestExchange/status/2103561248734351432"
+    }
+   ],
+   "flags": [
+    "项目自述"
+   ],
+   "title_width": 12,
+   "file_order": 2
+  },
+  {
+   "title": "HPC 与 Phantom 向 CFTC 提交评论信",
+   "summary": "主张协议开发者不应被视为金融中介；监管走向还没定。",
+   "sources": [
+    {
+     "name": "Hyperliquid Policy Center",
+     "url": "https://hyperliquidpolicy.org/blog/hpc-and-phantom-ask-the-cftc-to-make-room-for-onchain-market-infrastructure"
+    },
+    {
+     "name": "Odaily",
+     "url": "https://www.odaily.news/zh-CN/newsflash/520206"
+    }
+   ],
+   "flags": [],
+   "title_width": 17,
+   "file_order": 3
+  }
+ ],
+ "disclaimer": "AI 整理，非投资建议",
+ "provenance": {
+  "generator": "情报台 site.json",
+  "file": "/workspace/hl-daily-2026-09-26/site.json"
+ },
+ "_report": {
+  "skipped": [],
+  "long_titles": [],
+  "problems": [
+   {
+    "level": "info",
+    "msg": "往期没有 updated_at，只显示日期"
+   },
+   {
+    "level": "info",
+    "msg": "往期没有 score，按文件顺序"
+   }
+  ]
+ }
+}

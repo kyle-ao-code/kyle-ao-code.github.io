@@ -1,99 +1,29 @@
 ---
-import '../styles/tokens.css';
-import '../styles/site.css';
-import TweetCard from '../components/TweetCard.astro';
-import site from '../site.json';
+// 首页：整页由 src/data/home.json 的 sections 拼成。加新版块 = 在 components/sections/ 写组件 + 在 SECTIONS 注册 + 在 home.json 加一项
+import Base from '../layouts/Base.astro';
 import featured from '../data/featured.json';
-const items = [...featured.items].sort((a, b) => b.created_at.localeCompare(a.created_at));
-const base = import.meta.env.BASE_URL;
-const xUrl = `https://x.com/${site.handle}`;
-const size = site.featuredPageSize;
-const ogImage = new URL(`${base}icon-512.png`, Astro.site).href;
----
-<!doctype html>
-<html lang="zh-CN">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{site.name}</title>
-  <meta name="description" content={`${site.name} · ${site.disclaimer}`} />
-  <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
-  <link rel="icon" href={`${base}favicon-32.png`} sizes="32x32" type="image/png" />
-  <link rel="icon" href={`${base}favicon-16.png`} sizes="16x16" type="image/png" />
-  <link rel="apple-touch-icon" href={`${base}apple-touch-icon.png`} />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content={site.name} />
-  <meta property="og:title" content={site.name} />
-  <meta property="og:description" content={site.bio} />
-  <meta property="og:image" content={ogImage} />
-  <meta name="twitter:card" content="summary" />
-</head>
-<body>
-  <nav class="nav wrap">
-    <a class="logo" href={base}><img class="logo-mark" src={`${base}logo-tile-dark.svg`} alt="" width="32" height="32" /><span>{site.name}</span></a>
-    <div class="navr">
-      <a class="on" href="#featured">精选推文</a>
-      <a class="iconbtn" href={xUrl} target="_blank" rel="noopener" aria-label="X 主页">𝕏</a>
-    </div>
-  </nav>
-  <main class="wrap">
-    <section class="hero">
-      <img class="av" src={`${base}logo-tile-dark.svg`} alt={site.name} width="96" height="96" />
-      <div class="hcopy">
-        <h1 class="hname">{site.name}</h1>
-        <div class="handle">@{site.handle}</div>
-        <p class="bio">{site.bio}</p>
-        <a class="btn primary" href={xUrl} target="_blank" rel="noopener">𝕏 在 X 关注</a>
-      </div>
-    </section>
+import { sections, navLinks } from '../data';
+import SiteNav from '../components/sections/SiteNav.astro';
+import Hero from '../components/sections/Hero.astro';
+import Duo from '../components/sections/Duo.astro';
+import CardGrid from '../components/sections/CardGrid.astro';
+import ArticleRow from '../components/sections/ArticleRow.astro';
+import About from '../components/sections/About.astro';
+import SiteFooter from '../components/sections/SiteFooter.astro';
+const SECTIONS: Record<string, any> = { nav: SiteNav, hero: Hero, duo: Duo, grid: CardGrid, articles: ArticleRow, about: About, footer: SiteFooter };
 
-    <!-- 模块：精选推文。以后新模块按同样的 section.module 往下插 -->
-    <section class="module" id="featured">
-      <div class="sechead">
-        <div><h2 class="h2">精选推文</h2><p class="sub">每日从我的 X 里挑出来的</p></div>
-        {items.length > 0 && <span class="count">共 {items.length} 条</span>}
-      </div>
-      {items.length === 0 ? (
-        <div class="empty">
-          <div class="star">★</div>
-          <div class="et">第一批精选正在挑选中</div>
-          <p class="sub">在这之前，可以先去 X 看看我最近在聊什么。</p>
-          <a class="btn primary" href={xUrl} target="_blank" rel="noopener">去 X 看 @{site.handle} ↗</a>
-        </div>
-      ) : (
-        <>
-          <div class="grid">
-            {items.map((item, i) => <TweetCard item={item} hidden={i >= size} />)}
-          </div>
-          {items.length > size && <div class="more"><button class="btn" id="more" type="button" data-size={size}>加载更多</button></div>}
-        </>
-      )}
-    </section>
-  </main>
-  <footer class="foot wrap">
-    <p class="disclaimer">{site.disclaimer}</p>
-    <div class="footrow">
-      <span>© {new Date().getFullYear()} {site.name}</span>
-      <a href={xUrl} target="_blank" rel="noopener">𝕏 @{site.handle}</a>
-    </div>
-  </footer>
-  <script>
-    // 超过 8 行折叠，显示「展开全文」
-    document.querySelectorAll<HTMLElement>('.card').forEach((card) => {
-      const txt = card.querySelector<HTMLElement>('.txt.clamp');
-      const btn = card.querySelector<HTMLButtonElement>('.expand');
-      if (!txt || !btn) return;
-      const check = () => { if (txt.classList.contains('clamp')) btn.hidden = txt.scrollHeight <= txt.clientHeight + 2; };
-      check(); new ResizeObserver(check).observe(txt);
-      btn.addEventListener('click', () => { txt.classList.remove('clamp'); btn.hidden = true; });
-    });
-    // 加载更多：每次再显示一页
-    const more = document.getElementById('more');
-    more?.addEventListener('click', () => {
-      const hidden = [...document.querySelectorAll<HTMLElement>('.card[data-hidden]')];
-      hidden.slice(0, Number(more.dataset.size)).forEach((c) => c.removeAttribute('data-hidden'));
-      if (hidden.length <= Number(more.dataset.size)) more.parentElement?.remove();
-    });
-  </script>
-</body>
-</html>
+const items = [...featured.items].sort((a: any, b: any) => b.created_at.localeCompare(a.created_at));
+// 主题：按 featured.json 的 topics 顺序，只保留有帖子的
+const allTopics: { name: string; slug: string }[] = (featured as any).topics || [];
+const slugOf = Object.fromEntries(allTopics.map((t) => [t.name, t.slug]));
+const topics = allTopics.map((t) => ({ ...t, n: items.filter((x: any) => x.topic === t.name).length })).filter((t) => t.n > 0);
+const stats = { items: items.length, topics: topics.length, updated: (featured as any).generated_at };
+const links = navLinks('');
+const propsFor = (s: any) => ({ section: s, items, topics, slugOf, stats, links });
+---
+<Base>
+  {sections.map((s) => {
+    const C = SECTIONS[s.type];
+    return C ? <C {...propsFor(s)} /> : null;
+  })}
+</Base>

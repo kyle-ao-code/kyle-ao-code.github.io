@@ -1,0 +1,64 @@
+{
+ "schema": "hl-morning/v1",
+ "date": "2026-09-22",
+ "updated_at": null,
+ "updated_at_raw": null,
+ "window": {
+  "start": "2026-09-21T08:26:00+08:00",
+  "end": "2026-09-22T08:26:00+08:00"
+ },
+ "tracking": [],
+ "items": [
+  {
+   "title": "官方上线永续合约追踪止损",
+   "summary": "永续合约市场现在可以下追踪止损单，Docs 订单类型页有说明。",
+   "sources": [
+    {
+     "name": "HyperliquidX",
+     "url": "https://x.com/HyperliquidX/status/2101913891681055056"
+    },
+    {
+     "name": "Hyperliquid Docs",
+     "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/order-types"
+    }
+   ],
+   "flags": [],
+   "title_width": 12,
+   "file_order": 1
+  },
+  {
+   "title": "Nest 自报 TVL 破 2500 万美元，创历史新高",
+   "summary": "Nest 强调费用回流 veNEST，并推 HYPE Engine Vault；属项目方自述。",
+   "sources": [
+    {
+     "name": "Nest",
+     "url": "https://x.com/NestExchange/status/2102163583110946952"
+    }
+   ],
+   "flags": [
+    "项目自述"
+   ],
+   "title_width": 20,
+   "file_order": 2
+  }
+ ],
+ "disclaimer": "AI 整理，非投资建议",
+ "provenance": {
+  "generator": "情报台 site.json",
+  "file": "/workspace/hl-daily-2026-09-22/site.json"
+ },
+ "_report": {
+  "skipped": [],
+  "long_titles": [],
+  "problems": [
+   {
+    "level": "info",
+    "msg": "往期没有 updated_at，只显示日期"
+   },
+   {
+    "level": "info",
+    "msg": "往期没有 score，按文件顺序"
+   }
+  ]
+ }
+}

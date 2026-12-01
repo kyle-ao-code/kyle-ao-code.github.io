@@ -1,0 +1,95 @@
+{
+ "schema": "hl-morning/v1",
+ "date": "2026-10-01",
+ "updated_at": null,
+ "updated_at_raw": null,
+ "window": {
+  "start": "2026-09-30T08:14:00+08:00",
+  "end": "2026-10-01T08:14:00+08:00"
+ },
+ "tracking": [],
+ "items": [
+  {
+   "title": "375 万枚 HYPE 今天解除质押，10/7 分给团队",
+   "summary": "Hyperliquid Labs 在官方 Discord 说明，这批币属于和机构的场外交易，不在公开市场卖。",
+   "sources": [
+    {
+     "name": "Wu Blockchain",
+     "url": "https://x.com/wublockchain12/status/2105325895749861759"
+    },
+    {
+     "name": "Odaily",
+     "url": "https://www.odaily.news/zh-CN/newsflash/521688"
+    },
+    {
+     "name": "BeInCrypto",
+     "url": "https://beincrypto.com/hyperliquid-token-unlock-320-million-price-impact/"
+    }
+   ],
+   "flags": [
+    "媒体转述"
+   ],
+   "title_width": 21,
+   "file_order": 1
+  },
+  {
+   "title": "新加坡 10/5 社区活动报名已满，Jeff 谈自托管",
+   "summary": "Jeff Yan 对 The Block 说，Hyperliquid 的差异化在自托管和透明度，不是 24 小时交易。",
+   "sources": [
+    {
+     "name": "HyperliquidX",
+     "url": "https://x.com/HyperliquidX/status/2105177404394381496"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-09-30-hyperliquid-co-founder-jeff-yan-24-hour-clock-not-onchain-finances-true-differentiator-417286"
+    },
+    {
+     "name": "ChainCatcher",
+     "url": "https://www.chaincatcher.com/article/2293294"
+    }
+   ],
+   "flags": [],
+   "title_width": 22,
+   "file_order": 2
+  },
+  {
+   "title": "Ascend 回购改为 HYPE、KNTQ 各半",
+   "summary": "原先是 90% HYPE、10% KNTQ；Nest 称 HYPE Engine Vault 累计分发 122 万美元。",
+   "sources": [
+    {
+     "name": "Ascend",
+     "url": "https://x.com/AscendLaunch/status/2105334639556788596"
+    },
+    {
+     "name": "Nest",
+     "url": "https://x.com/NestExchange/status/2105322983954760092"
+    }
+   ],
+   "flags": [
+    "项目自述"
+   ],
+   "title_width": 16,
+   "file_order": 3
+  }
+ ],
+ "disclaimer": "AI 整理，非投资建议",
+ "provenance": {
+  "generator": "情报台 site.json",
+  "file": "/workspace/hl-daily-2026-10-01/site.json"
+ },
+ "_report": {
+  "skipped": [],
+  "long_titles": [],
+  "problems": [
+   {
+    "level": "info",
+    "msg": "往期没有 updated_at，只显示日期"
+   },
+   {
+    "level": "info",
+    "msg": "往期没有 score，按文件顺序"
+   }
+  ]
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "schema": "hl-morning/v1",
+ "date": "2026-10-06",
+ "updated_at": null,
+ "updated_at_raw": null,
+ "window": {
+  "start": "2026-10-05T08:16:00+08:00",
+  "end": "2026-10-06T08:16:00+08:00"
+ },
+ "tracking": [
+  "众议院期限",
+  "币安提现",
+  "官方公告"
+ ],
+ "items": [
+  {
+   "title": "援助基金两天买入约 19 万枚 HYPE，USDC 见底",
+   "summary": "10/4–10/5 援助基金买入约 1730 万美元 HYPE，远高于平时；账上 USDC 只剩约 1.46 万美元。",
+   "sources": [
+    {
+     "name": "Odaily",
+     "url": "https://www.odaily.news/zh-CN/newsflash/522529"
+    },
+    {
+     "name": "swolecharts",
+     "url": "https://swolecharts.com/hyperliquid/assistance-fund"
+    },
+    {
+     "name": "The Token Press",
+     "url": "https://www.thetokenpress.com/article/hyperliquid-records-first-14-58m-usdc-reserve-yield-payment-c7a495c4"
+    }
+   ],
+   "flags": [],
+   "title_width": 21,
+   "file_order": 1
+  },
+  {
+   "title": "「24 小时销毁 1015 万美元」多是援助基金买入",
+   "summary": "援助基金买入的 HYPE 计为非流通，真正打进销毁地址的累计只有约 112 万枚。",
+   "sources": [
+    {
+     "name": "TechFlow",
+     "url": "https://techflowpost.com/newsletter/138839"
+    },
+    {
+     "name": "PANews",
+     "url": "https://www.panews.io/articles/01a109db-c69e-76cf-94ba-945e5c909a05"
+    },
+    {
+     "name": "swolecharts",
+     "url": "https://swolecharts.com/hyperliquid/assistance-fund"
+    }
+   ],
+   "flags": [],
+   "title_width": 22,
+   "file_order": 2
+  },
+  {
+   "title": "375 万枚今天解除质押，10/7 分给团队成员",
+   "summary": "联创在官方 Discord 说这批币整批场外卖给一家机构，不在公开市场出售。",
+   "sources": [
+    {
+     "name": "BeInCrypto",
+     "url": "https://beincrypto.com/hyperliquid-token-unlock-320-million-price-impact/"
+    },
+    {
+     "name": "Unlocks",
+     "url": "https://insights.unlocks.app/weekly-unlock-digest-oct-5-oct-11-2026-hypes-team-payout-goes-otc/"
+    },
+    {
+     "name": "BBX",
+     "url": "https://bbx.com/zh-Hans/news-detail/3111680"
+    }
+   ],
+   "flags": [
+    "媒体转述"
+   ],
+   "title_width": 20,
+   "file_order": 3
+  },
+  {
+   "title": "Bloomberg Terminal 可看 Hyperliquid 行情",
+   "summary": "可看部分永续合约实时行情、不能下单，是可见度上的进展，和交易接入、监管准入无关。",
+   "sources": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/hyperliquid-perpetual-prices-land-on-bloomberg-terminal/"
+    },
+    {
+     "name": "Hyperliquid Daily",
+     "url": "https://x.com/HYPERDailyTK/status/2107017951681335633"
+    }
+   ],
+   "flags": [
+    "媒体转述"
+   ],
+   "title_width": 20,
+   "file_order": 4
+  },
+  {
+   "title": "Polymarket 拿周末收入对比 HYPE 估值",
+   "summary": "连续第二天有项目拿收入和 Hyperliquid 比，前一天是 Pump.fun；这次只取一个周末，口径偏挑选。",
+   "sources": [
+    {
+     "name": "Odaily",
+     "url": "https://www.odaily.news/zh-CN/newsflash/522564"
+    },
+    {
+     "name": "cryptonews",
+     "url": "https://cryptonews.net/news/altcoins/33541056/"
+    }
+   ],
+   "flags": [
+    "项目自述"
+   ],
+   "title_width": 18,
+   "file_order": 5
+  },
+  {
+   "title": "今天有机构论坛和黑客松，Jeff 明天上主舞台",
+   "summary": "Hyperliquid Forum 机构场和 Hype Global 黑客松由第三方主办；Jeff Yan 和 Hart Lambur 10/7 11:00 在 OKX 主舞台对谈。",
+   "sources": [
+    {
+     "name": "TOKEN2049",
+     "url": "https://token2049.com/singapore/agenda"
+    }
+   ],
+   "flags": [],
+   "title_width": 21,
+   "file_order": 6
+  }
+ ],
+ "disclaimer": "AI 整理，非投资建议",
+ "provenance": {
+  "generator": "情报台 site.json",
+  "file": "/workspace/hl-daily-2026-10-06/site.json"
+ },
+ "_report": {
+  "skipped": [],
+  "long_titles": [],
+  "problems": [
+   {
+    "level": "info",
+    "msg": "往期没有 updated_at，只显示日期"
+   },
+   {
+    "level": "info",
+    "msg": "往期没有 score，按文件顺序"
+   }
+  ]
+ }
+}
