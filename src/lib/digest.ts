@@ -14,6 +14,20 @@ ${SCOPE} nav.toc {
   overflow: visible;
 }
 body:has(${SCOPE}) .foot { position: relative; z-index: 16; background: var(--c-bg); }
+/* 馆的 .src / .src a 是晨报出处小标签，.pill 是馆里的小胶囊。文章里同名类是引用出处和行内标记，把馆的样式拨回去。 */
+${SCOPE} .src { display: block; grid-column: auto; gap: normal; flex-wrap: nowrap; }
+${SCOPE} .src a {
+  font-size: inherit;
+  color: var(--accent);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  border-radius: 0;
+  padding: 0;
+  text-decoration: none;
+}
+${SCOPE} .src a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+${SCOPE} .pill { align-self: auto; border: 0; }
 /* 按钮改回文档流，放在目录顶部，跟着目录一起走，不再固定在视口上盖住正文。 */
 ${SCOPE} .theme {
   position: static;
