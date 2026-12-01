@@ -1,0 +1,102 @@
+{
+ "schema": "hl-morning/v1",
+ "date": "2026-09-25",
+ "updated_at": null,
+ "updated_at_raw": null,
+ "window": {
+  "start": "2026-09-24T08:09:00+08:00",
+  "end": "2026-09-25T08:09:00+08:00"
+ },
+ "tracking": [],
+ "items": [
+  {
+   "title": "币安现货上线 HYPE（Seed Tag）",
+   "summary": "提现预计 9/25 19:00（北京时间）开放；Hyperliquid 官方账号本窗没有对应原帖。",
+   "sources": [
+    {
+     "name": "Binance",
+     "url": "https://www.binance.com/en/support/announcement/detail/d49de208bb6d4a26b02677d7c3d89b5d"
+    },
+    {
+     "name": "ChainCatcher",
+     "url": "https://www.chaincatcher.com/article/2291998"
+    },
+    {
+     "name": "TechFlow",
+     "url": "https://www.techflowpost.com/article/34240"
+    }
+   ],
+   "flags": [],
+   "title_width": 15,
+   "file_order": 1
+  },
+  {
+   "title": "DoubleZero 上线 Hyperliquid 专线光纤行情",
+   "summary": "DoubleZero 为 Hyperliquid 交易者提供专线光纤行情，Docs 的非验证节点页面也已列入。",
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/doublezero-brings-dedicated-fiber-market-data-hyperliquid-traders"
+    },
+    {
+     "name": "Hyperliquid Docs",
+     "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/nodes/foundation-non-validating-node-for-infra-providers"
+    }
+   ],
+   "flags": [],
+   "title_width": 20,
+   "file_order": 2
+  },
+  {
+   "title": "Paragon 上线美债收益率永续合约",
+   "summary": "品种是 2 年和 30 年期美债收益率；Nest 完成 Epoch 43 回购并发奖。都是项目方自述。",
+   "sources": [
+    {
+     "name": "Paragon",
+     "url": "https://x.com/tradeparagon/status/2103126961874928066"
+    },
+    {
+     "name": "Nest",
+     "url": "https://x.com/NestExchange/status/2103120246697504899"
+    }
+   ],
+   "flags": [
+    "项目自述"
+   ],
+   "title_width": 15,
+   "file_order": 3
+  },
+  {
+   "title": "HPC：mandatory records 可留在公链上",
+   "summary": "HPC 称 CFTC 允许这类记录留在公链、不必另存链下副本；这是政策方的说法，不是最终规则文本。",
+   "sources": [
+    {
+     "name": "HyperliquidPC",
+     "url": "https://x.com/HyperliquidPC/status/2103239348804293099"
+    }
+   ],
+   "flags": [],
+   "title_width": 18,
+   "file_order": 4
+  }
+ ],
+ "disclaimer": "AI 整理，非投资建议",
+ "provenance": {
+  "generator": "情报台 site.json",
+  "file": "/workspace/hl-daily-2026-09-25/site.json"
+ },
+ "_report": {
+  "skipped": [],
+  "long_titles": [],
+  "problems": [
+   {
+    "level": "info",
+    "msg": "往期没有 updated_at，只显示日期"
+   },
+   {
+    "level": "info",
+    "msg": "往期没有 score，按文件顺序"
+   }
+  ]
+ }
+}

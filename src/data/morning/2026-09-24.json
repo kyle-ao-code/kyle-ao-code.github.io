@@ -1,0 +1,87 @@
+{
+ "schema": "hl-morning/v1",
+ "date": "2026-09-24",
+ "updated_at": null,
+ "updated_at_raw": null,
+ "window": {
+  "start": "2026-09-23T08:25:00+08:00",
+  "end": "2026-09-24T08:25:00+08:00"
+ },
+ "tracking": [],
+ "items": [
+  {
+   "title": "官方宣布未平仓量创 180 亿美元纪录",
+   "summary": "官方注明这是双边计算的数字；本窗没有新的功能上线公告。",
+   "sources": [
+    {
+     "name": "HyperliquidX",
+     "url": "https://x.com/HyperliquidX/status/2102643437896110439"
+    },
+    {
+     "name": "PANews",
+     "url": "https://www.panewslab.com/zh/articles/01a0ccff-d852-71a9-ba51-c1288162c101"
+    }
+   ],
+   "flags": [],
+   "title_width": 17,
+   "file_order": 1
+  },
+  {
+   "title": "NEAR 现货已在 Hyperliquid 部署",
+   "summary": "NEAR Protocol 宣布已部署，Hyperliquid 官方账号本窗没有对应原帖。",
+   "sources": [
+    {
+     "name": "TechFlow",
+     "url": "https://www.techflowpost.com/newsletter/137431"
+    },
+    {
+     "name": "ChainCatcher",
+     "url": "https://www.chaincatcher.com/article/2291702"
+    }
+   ],
+   "flags": [
+    "项目自述"
+   ],
+   "title_width": 15,
+   "file_order": 2
+  },
+  {
+   "title": "Liquid 上线 OURA Pre-IPO 永续合约",
+   "summary": "Nest 自报代币化股票 TVL 超过 37.5 万美元；都是项目方原帖。",
+   "sources": [
+    {
+     "name": "Liquid",
+     "url": "https://x.com/liquidtrading/status/2102803725446168858"
+    },
+    {
+     "name": "Nest",
+     "url": "https://x.com/NestExchange/status/2102812740767072318"
+    }
+   ],
+   "flags": [
+    "项目自述"
+   ],
+   "title_width": 17,
+   "file_order": 3
+  }
+ ],
+ "disclaimer": "AI 整理，非投资建议",
+ "provenance": {
+  "generator": "情报台 site.json",
+  "file": "/workspace/hl-daily-2026-09-24/site.json"
+ },
+ "_report": {
+  "skipped": [],
+  "long_titles": [],
+  "problems": [
+   {
+    "level": "info",
+    "msg": "往期没有 updated_at，只显示日期"
+   },
+   {
+    "level": "info",
+    "msg": "往期没有 score，按文件顺序"
+   }
+  ]
+ }
+}

@@ -1,0 +1,594 @@
+{
+ "generated_at": "2026-10-08T17:29:03+08:00",
+ "latest": "2026-10-08",
+ "dates": [
+  "2026-10-08",
+  "2026-10-07",
+  "2026-10-06",
+  "2026-10-05",
+  "2026-10-04",
+  "2026-10-03",
+  "2026-10-02",
+  "2026-10-01",
+  "2026-09-30",
+  "2026-09-29",
+  "2026-09-28",
+  "2026-09-27",
+  "2026-09-26",
+  "2026-09-25",
+  "2026-09-24",
+  "2026-09-23",
+  "2026-09-22",
+  "2026-09-21"
+ ],
+ "missing": [],
+ "items": [
+  {
+   "date": "2026-10-08",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": "2026-10-08T08:25:42+08:00",
+   "items": 6,
+   "tracking": [
+    "众议院期限",
+    "MAS 后续"
+   ],
+   "status_suspects": 0,
+   "flags": 3,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v3-md-links",
+    "today_paragraphs": 3,
+    "views": 6,
+    "uncertain_views": 2,
+    "warnings": []
+   },
+   "issue_no": 18
+  },
+  {
+   "date": "2026-10-07",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 4,
+   "tracking": [
+    "众议院期限",
+    "币安提现",
+    "官方公告"
+   ],
+   "status_suspects": 0,
+   "flags": 2,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v3-md-links",
+    "today_paragraphs": 3,
+    "views": 6,
+    "uncertain_views": 0,
+    "warnings": []
+   },
+   "issue_no": 17
+  },
+  {
+   "date": "2026-10-06",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 6,
+   "tracking": [
+    "众议院期限",
+    "币安提现",
+    "官方公告"
+   ],
+   "status_suspects": 0,
+   "flags": 3,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v3-md-links",
+    "today_paragraphs": 2,
+    "views": 7,
+    "uncertain_views": 1,
+    "warnings": []
+   },
+   "issue_no": 16
+  },
+  {
+   "date": "2026-10-05",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 4,
+   "tracking": [
+    "众议院期限",
+    "币安提现",
+    "官方公告"
+   ],
+   "status_suspects": 0,
+   "flags": 2,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v3-md-links",
+    "today_paragraphs": 2,
+    "views": 6,
+    "uncertain_views": 2,
+    "warnings": []
+   },
+   "issue_no": 15
+  },
+  {
+   "date": "2026-10-04",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 1,
+   "tracking": [
+    "众议院期限",
+    "币安提现",
+    "官方公告"
+   ],
+   "status_suspects": 0,
+   "flags": 1,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v2-list-fields",
+    "today_paragraphs": 1,
+    "views": 6,
+    "uncertain_views": 4,
+    "warnings": []
+   },
+   "issue_no": 14
+  },
+  {
+   "date": "2026-10-03",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 2,
+   "tracking": [
+    "众议院期限",
+    "币安提现",
+    "官方公告"
+   ],
+   "status_suspects": 0,
+   "flags": 2,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v2-list-fields",
+    "today_paragraphs": 1,
+    "views": 6,
+    "uncertain_views": 3,
+    "warnings": []
+   },
+   "issue_no": 13
+  },
+  {
+   "date": "2026-10-02",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 3,
+   "tracking": [
+    "众议院期限",
+    "币安提现",
+    "官方公告"
+   ],
+   "status_suspects": 0,
+   "flags": 2,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v2-list-fields",
+    "today_paragraphs": 1,
+    "views": 6,
+    "uncertain_views": 2,
+    "warnings": []
+   },
+   "issue_no": 12
+  },
+  {
+   "date": "2026-10-01",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 3,
+   "tracking": [],
+   "status_suspects": 0,
+   "flags": 2,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v2-list-fields",
+    "today_paragraphs": 1,
+    "views": 6,
+    "uncertain_views": 3,
+    "warnings": []
+   },
+   "issue_no": 11
+  },
+  {
+   "date": "2026-09-30",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 2,
+   "tracking": [
+    "币安提现"
+   ],
+   "status_suspects": 0,
+   "flags": 1,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v2-list-fields",
+    "today_paragraphs": 1,
+    "views": 7,
+    "uncertain_views": 0,
+    "warnings": []
+   },
+   "issue_no": 10
+  },
+  {
+   "date": "2026-09-29",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 1,
+   "tracking": [
+    "币安提现"
+   ],
+   "status_suspects": 0,
+   "flags": 1,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v2-list-fields",
+    "today_paragraphs": 1,
+    "views": 7,
+    "uncertain_views": 2,
+    "warnings": []
+   },
+   "issue_no": 9
+  },
+  {
+   "date": "2026-09-28",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 1,
+   "tracking": [
+    "币安提现"
+   ],
+   "status_suspects": 0,
+   "flags": 1,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v2-list-fields",
+    "today_paragraphs": 1,
+    "views": 6,
+    "uncertain_views": 2,
+    "warnings": []
+   },
+   "issue_no": 8
+  },
+  {
+   "date": "2026-09-27",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 1,
+   "tracking": [
+    "币安提现"
+   ],
+   "status_suspects": 0,
+   "flags": 1,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v2-list-fields",
+    "today_paragraphs": 1,
+    "views": 7,
+    "uncertain_views": 2,
+    "warnings": []
+   },
+   "issue_no": 7
+  },
+  {
+   "date": "2026-09-26",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 3,
+   "tracking": [
+    "币安提现"
+   ],
+   "status_suspects": 0,
+   "flags": 2,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v2-list-fields",
+    "today_paragraphs": 1,
+    "views": 7,
+    "uncertain_views": 2,
+    "warnings": []
+   },
+   "issue_no": 6
+  },
+  {
+   "date": "2026-09-25",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 4,
+   "tracking": [],
+   "status_suspects": 0,
+   "flags": 1,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v2-list-fields",
+    "today_paragraphs": 1,
+    "views": 7,
+    "uncertain_views": 1,
+    "warnings": []
+   },
+   "issue_no": 5
+  },
+  {
+   "date": "2026-09-24",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 3,
+   "tracking": [],
+   "status_suspects": 0,
+   "flags": 2,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v2-list-fields",
+    "today_paragraphs": 1,
+    "views": 6,
+    "uncertain_views": 1,
+    "warnings": []
+   },
+   "issue_no": 4
+  },
+  {
+   "date": "2026-09-23",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 1,
+   "tracking": [
+    "官方公告"
+   ],
+   "status_suspects": 0,
+   "flags": 1,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v2-list-fields",
+    "today_paragraphs": 1,
+    "views": 7,
+    "uncertain_views": 3,
+    "warnings": []
+   },
+   "issue_no": 3
+  },
+  {
+   "date": "2026-09-22",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 2,
+   "tracking": [],
+   "status_suspects": 0,
+   "flags": 1,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v2-list-fields",
+    "today_paragraphs": 1,
+    "views": 6,
+    "uncertain_views": 4,
+    "warnings": []
+   },
+   "issue_no": 2
+  },
+  {
+   "date": "2026-09-21",
+   "origin": "site.json",
+   "problems": [
+    {
+     "level": "info",
+     "msg": "往期没有 updated_at，只显示日期"
+    },
+    {
+     "level": "info",
+     "msg": "往期没有 score，按文件顺序"
+    }
+   ],
+   "updated_at": null,
+   "items": 1,
+   "tracking": [
+    "官方公告"
+   ],
+   "status_suspects": 0,
+   "flags": 0,
+   "skipped": 0,
+   "long_titles": 0,
+   "parsed": {
+    "format": "v1-paragraph-fields",
+    "today_paragraphs": 1,
+    "views": 7,
+    "uncertain_views": 4,
+    "warnings": [
+     "观点 1 缺字段 结论",
+     "观点 2 缺字段 结论",
+     "观点 3 缺字段 结论",
+     "观点 4 缺字段 结论",
+     "观点 5 缺字段 结论",
+     "观点 6 缺字段 结论",
+     "观点 7 缺字段 结论"
+    ]
+   },
+   "issue_no": 1
+  }
+ ]
+}

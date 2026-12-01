@@ -1,0 +1,104 @@
+{
+ "schema": "hl-morning/v1",
+ "date": "2026-10-05",
+ "updated_at": null,
+ "updated_at_raw": null,
+ "window": {
+  "start": "2026-10-04T08:14:00+08:00",
+  "end": "2026-10-05T08:14:00+08:00"
+ },
+ "tracking": [
+  "众议院期限",
+  "币安提现",
+  "官方公告"
+ ],
+ "items": [
+  {
+   "title": "AQAv2 首笔 1458 万 USDC 已付到协议侧",
+   "summary": "是否已转进援助基金、什么时候开始买入，本窗还没有可核的链上证据。",
+   "sources": [
+    {
+     "name": "The Token Press",
+     "url": "https://www.thetokenpress.com/article/hyperliquid-records-first-14-58m-usdc-reserve-yield-payment-c7a495c4"
+    },
+    {
+     "name": "TechFlow",
+     "url": "https://www.techflowpost.com/newsletter/138780"
+    }
+   ],
+   "flags": [
+    "媒体转述"
+   ],
+   "title_width": 18,
+   "file_order": 1
+  },
+  {
+   "title": "priority fees 成 HYPE 新销毁来源",
+   "summary": "按 Docs 规则，priority fees 会被销毁；金额小但持续，目前几乎只有少数做市商在用。",
+   "sources": [
+    {
+     "name": "Hyperliquid Docs",
+     "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/priority-fees"
+    },
+    {
+     "name": "Odaily",
+     "url": "https://www.odaily.news/zh-CN/newsflash/522450"
+    }
+   ],
+   "flags": [],
+   "title_width": 16,
+   "file_order": 2
+  },
+  {
+   "title": "HyperLink 融资 250 万美元",
+   "summary": "trade.xyz 交易笔数破 2 亿；两条都是项目方自己报的数字。",
+   "sources": [
+    {
+     "name": "TechFlow",
+     "url": "https://www.techflowpost.com/en-US/newsletter/138817"
+    },
+    {
+     "name": "Odaily",
+     "url": "https://www.odaily.news/zh-CN/newsflash/522431"
+    }
+   ],
+   "flags": [
+    "项目自述"
+   ],
+   "title_width": 13,
+   "file_order": 3
+  },
+  {
+   "title": "新加坡社区活动今天开场，Jeff 10/7 上台",
+   "summary": "TOKEN2049 议程显示，Jeff Yan 和 Hart Lambur 10/7 11:00 在 OKX 主舞台对谈，10/8 还有一场机构场。",
+   "sources": [
+    {
+     "name": "TOKEN2049",
+     "url": "https://token2049.com/singapore/agenda"
+    }
+   ],
+   "flags": [],
+   "title_width": 19,
+   "file_order": 4
+  }
+ ],
+ "disclaimer": "AI 整理，非投资建议",
+ "provenance": {
+  "generator": "情报台 site.json",
+  "file": "/workspace/hl-daily-2026-10-05/site.json"
+ },
+ "_report": {
+  "skipped": [],
+  "long_titles": [],
+  "problems": [
+   {
+    "level": "info",
+    "msg": "往期没有 updated_at，只显示日期"
+   },
+   {
+    "level": "info",
+    "msg": "往期没有 score，按文件顺序"
+   }
+  ]
+ }
+}

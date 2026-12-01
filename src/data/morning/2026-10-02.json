@@ -1,0 +1,91 @@
+{
+ "schema": "hl-morning/v1",
+ "date": "2026-10-02",
+ "updated_at": null,
+ "updated_at_raw": null,
+ "window": {
+  "start": "2026-10-01T08:16:00+08:00",
+  "end": "2026-10-02T08:16:00+08:00"
+ },
+ "tracking": [
+  "众议院期限",
+  "币安提现",
+  "官方公告"
+ ],
+ "items": [
+  {
+   "title": "Kinetiq 发放最终 kPoints，开放认购",
+   "summary": "按项目方原帖，可认购 5000 万枚 KNTQ，窗口 10 天；Ascend 澄清会和 Kinetiq 长期对齐。",
+   "sources": [
+    {
+     "name": "Kinetiq",
+     "url": "https://x.com/Kinetiq_xyz/status/2105629210048078216"
+    },
+    {
+     "name": "Ascend",
+     "url": "https://x.com/AscendLaunch/status/2105751119037391125"
+    }
+   ],
+   "flags": [
+    "项目自述"
+   ],
+   "title_width": 17,
+   "file_order": 1
+  },
+  {
+   "title": "HPC 提交 MiCA 反馈：永续应归 MiFID II",
+   "summary": "这是 HPC 首次在美国以外提交政策意见；咨询反馈不等于欧盟已经作出分类。",
+   "sources": [
+    {
+     "name": "Hyperliquid Policy Center",
+     "url": "https://hyperliquidpolicy.org/blog/hpc-urges-the-european-commission-to-build-on-the-eu%E2%80%99s-existing-rules-for-onchain-markets"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-10-01-hyperliquid-circle-mica-review-417452"
+    },
+    {
+     "name": "Odaily",
+     "url": "https://www.odaily.news/zh-CN/newsflash/521907"
+    }
+   ],
+   "flags": [],
+   "title_width": 19,
+   "file_order": 2
+  },
+  {
+   "title": "Copper 上线 Hyperliquid 永续合约机构交易界面",
+   "summary": "机构入口多了一条公关一手消息，机构实际接入量还没有数据。",
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/copper-launches-hyperliquid-trading-interface-302896102.html"
+    }
+   ],
+   "flags": [
+    "项目自述"
+   ],
+   "title_width": 22,
+   "file_order": 3
+  }
+ ],
+ "disclaimer": "AI 整理，非投资建议",
+ "provenance": {
+  "generator": "情报台 site.json",
+  "file": "/workspace/hl-daily-2026-10-02/site.json"
+ },
+ "_report": {
+  "skipped": [],
+  "long_titles": [],
+  "problems": [
+   {
+    "level": "info",
+    "msg": "往期没有 updated_at，只显示日期"
+   },
+   {
+    "level": "info",
+    "msg": "往期没有 score，按文件顺序"
+   }
+  ]
+ }
+}

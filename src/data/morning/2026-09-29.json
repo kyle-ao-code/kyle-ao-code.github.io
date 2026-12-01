@@ -1,0 +1,57 @@
+{
+ "schema": "hl-morning/v1",
+ "date": "2026-09-29",
+ "updated_at": null,
+ "updated_at_raw": null,
+ "window": {
+  "start": "2026-09-28T08:09:00+08:00",
+  "end": "2026-09-29T08:09:00+08:00"
+ },
+ "tracking": [
+  "币安提现"
+ ],
+ "items": [
+  {
+   "title": "Share 上线 NFL 预测市场",
+   "summary": "Nest 进入 Epoch 44，Liquid 上 pre-IPO 永续合约，Bounce 开 Week 2/3 竞赛空投；都是项目方原帖。",
+   "sources": [
+    {
+     "name": "Share",
+     "url": "https://x.com/sharexyz/status/2104671234437116287"
+    },
+    {
+     "name": "Nest",
+     "url": "https://x.com/NestExchange/status/2104629712353939543"
+    },
+    {
+     "name": "Liquid",
+     "url": "https://x.com/liquidtrading/status/2104645988120166611"
+    }
+   ],
+   "flags": [
+    "项目自述"
+   ],
+   "title_width": 12,
+   "file_order": 1
+  }
+ ],
+ "disclaimer": "AI 整理，非投资建议",
+ "provenance": {
+  "generator": "情报台 site.json",
+  "file": "/workspace/hl-daily-2026-09-29/site.json"
+ },
+ "_report": {
+  "skipped": [],
+  "long_titles": [],
+  "problems": [
+   {
+    "level": "info",
+    "msg": "往期没有 updated_at，只显示日期"
+   },
+   {
+    "level": "info",
+    "msg": "往期没有 score，按文件顺序"
+   }
+  ]
+ }
+}
