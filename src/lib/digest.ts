@@ -28,6 +28,8 @@ ${SCOPE} .src a {
 }
 ${SCOPE} .src a:hover { color: var(--accent); border-bottom-color: var(--accent); }
 ${SCOPE} .pill { align-self: auto; border: 0; }
+/* 正文里的长链接（整段网址）在窄屏上会把整页撑出横向滚动。目录自己的滚动已经拿掉，这里不要再多一条。 */
+${SCOPE} a { overflow-wrap: anywhere; }
 /* 按钮改回文档流，放在目录顶部，跟着目录一起走，不再固定在视口上盖住正文。 */
 ${SCOPE} .theme {
   position: static;
